@@ -7,7 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.nhutltmdev.workers.dev-09090b?style=flat-square)](https://portfolio.nhutltmdev.workers.dev)
 [![FitPC Live](https://img.shields.io/badge/Live_Product-fitpc.vn-0284c7?style=flat-square)](https://fitpc.vn)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square)](https://www.linkedin.com/in/nhut-le-tran-minh-7911641b3)
-[![Email](https://img.shields.io/badge/Email-Hire_%2F_Collaborate-059669?style=flat-square)](mailto:letranminhnhut20012019+work@gmail.com?subject=%5BGitHub%5D%20Project%20Inquiry)
+[![Email](https://img.shields.io/badge/Email-Get_in_Touch-059669?style=flat-square)](mailto:letranminhnhut20012019+work@gmail.com?subject=%5BGitHub%5D%20Technical%20Inquiry)
 
 4+ years at **IDS Vietnam** building Java Spring Boot, Laravel, Python/FastAPI, and Go backends on AWS — from system architecture and IaC (**Terraform, AWS CDK, CloudFormation**) to CI/CD and **Amazon Bedrock** LLM pipelines.
 
@@ -46,9 +46,9 @@ Most production and IP-sensitive repositories are kept **private**. Full archite
 
 ---
 
-### Let's Work Together
+### Let's Connect
 
-Available for **freelance & contract** engagements across backend systems, internal dashboards, AI pipelines, and AWS IaC foundations.
+Open to technical discussions, system architecture reviews, and meaningful engineering collaborations.
 
 - Portfolio & Online CV: **[portfolio.nhutltmdev.workers.dev](https://portfolio.nhutltmdev.workers.dev)**
 - Email: **letranminhnhut20012019+work@gmail.com**
